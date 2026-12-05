@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "siteName": "Liberté pour les animaux",
+    "description": "Freedom for Animals est une association israélienne qui enquête, fait évoluer la loi et sensibilise, jusqu'à ce que les animaux en Israël vivent sans souffrance."
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "Qui sommes-nous",
+    "campaigns": "Campagnes",
+    "involved": "Agir",
+    "donate": "Faire un don",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Fermer",
+    "skip": "Aller au contenu",
+    "language": "Langue"
+  },
+  "common": {
+    "donate": "Faire un don",
+    "donateNow": "Donner maintenant",
+    "learnMore": "En savoir plus",
+    "readMore": "Lire la suite",
+    "allCampaigns": "Toutes les campagnes",
+    "newCampaign": "Nouvelle campagne",
+    "backToCampaigns": "Retour aux campagnes",
+    "follow": "Suivez-nous",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "section46": "L'association est reconnue au titre de l'article 46 du code des impôts israélien : les dons des contribuables israéliens ouvrent droit à un crédit d'impôt.",
+    "sending": "Envoi…",
+    "sent": "Merci ! Nous avons bien reçu votre message et vous répondrons rapidement.",
+    "error": "Une erreur est survenue. Réessayez ou écrivez-nous directement.",
+    "required": "Obligatoire",
+    "opensNew": "(s'ouvre dans un nouvel onglet)"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Freedom for Animals · Israël",
+      "line1": "La liberté",
+      "line2": "pour tous ceux",
+      "highlight": "qui ressentent.",
+      "sub": "Nous révélons ce que l'industrie cache, changeons la loi et enseignons une autre façon de manger, jusqu'à ce que les animaux en Israël vivent sans souffrance.",
+      "ctaPrimary": "Rejoindre le combat",
+      "ctaSecondary": "Nos campagnes"
+    },
+    "ticker": [
+      "Transport aérien d'animaux vivants vers Israël : arrêté",
+      "72 % des Israéliens contre les transports d'animaux vivants",
+      "3 installations de transport d'animaux vivants : bloquées",
+      "2 000+ signataires de la charte végétale",
+      "10 000+ personnes rencontrées en périphérie",
+      "7 villes partenaires en éducation environnementale"
+    ],
+    "spotlight": {
+      "kicker": "Israël pour les cochons",
+      "title": "Soyez leurs anges.",
+      "quote": "J'ai besoin d'un ange.",
+      "text": "En Israël, les cochons vivent et meurent loin des regards. Votre don envoie nos enquêteurs sur le terrain et nous permet de nous battre pour eux devant les tribunaux.",
+      "cta": "Devenez leur ange",
+      "secondary": "À propos de la campagne"
+    },
+    "mission": {
+      "label": "Qui sommes-nous",
+      "title": "Amour. Compassion. Non-violence. Vérité.",
+      "text": "Freedom for Animals est une association à but non lucratif qui mène des projets de protection des animaux et de l'environnement. Tolérance zéro pour l'exploitation animale et la destruction de la nature. Inspirés par Tolstoï et Gandhi, nous croyons qu'un vrai changement se construit sur la vérité.",
+      "cta": "Notre histoire"
+    },
+    "stats": {
+      "label": "Impact",
+      "title": "Un changement mesurable.",
+      "items": [
+        { "value": "2016", "label": "l'année où le transport aérien d'animaux vivants vers Israël a cessé, après notre enquête" },
+        { "value": "72 %", "label": "des Israéliens s'opposent aux transports d'animaux vivants" },
+        { "value": "10 000+", "label": "personnes rencontrées en face à face en périphérie" },
+        { "value": "2 000+", "label": "signataires de la charte de l'alimentation végétale" },
+        { "value": "7", "label": "villes partenaires en éducation environnementale" },
+        { "value": "3", "label": "nouvelles installations de transport d'animaux vivants bloquées" }
+      ]
+    },
+    "campaigns": {
+      "label": "Nos campagnes",
+      "title": "Quatre fronts. Un seul but.",
+      "text": "Chaque campagne naît d'une enquête, s'appuie sur la loi et atteint le grand public."
+    },
+    "approach": {
+      "label": "Notre méthode",
+      "title": "Du terrain à la Knesset, jusqu'à votre assiette.",
+      "items": [
+        { "title": "Enquêtes", "text": "Notre équipe documente le transport et la maltraitance des animaux et révèle la réalité de l'industrie porcine. Elle compte parmi les équipes de pointe au monde sur le transport d'animaux vivants." },
+        { "title": "Loi et plaidoyer", "text": "Nous défendons des lois, conseillons les collectivités sur l'environnement et agissons à l'international, y compris à l'ONU." },
+        { "title": "Éducation", "text": "À partir des rapports de l'ONU, nous montrons le lien entre industries alimentaires et crise climatique dans les écoles, les mairies et les communautés." }
+      ]
+    },
+    "wins": {
+      "label": "Victoires",
+      "title": "Ensemble, les choses bougent.",
+      "items": [
+        { "when": "Décembre 2016", "title": "Vols suspendus", "text": "Après notre enquête, le transport aérien d'animaux vivants vers Israël a été arrêté." },
+        { "when": "2017–2018", "title": "Le public avec nous", "text": "Un sondage révèle que 72 % des Israéliens s'opposent aux transports d'animaux vivants." },
+        { "when": "Nord et sud", "title": "Installations bloquées", "text": "Nous avons contribué à empêcher de nouvelles installations à Ein Carmel, Ein Yahav et Sde Yoav." },
+        { "when": "Dans les communautés", "title": "Fêtes sans animaux", "text": "Des communautés ont cessé d'utiliser des animaux lors de fêtes comme Lag BaOmer." },
+        { "when": "2025", "title": "Une voix pour les poissons", "text": "Nous avons mobilisé le public lors de la consultation du ministère de l'Agriculture sur les espèces de poissons importables." },
+        { "when": "2026", "title": "Soyez leurs anges", "text": "Lancement d'une campagne nationale pour les cochons d'Israël." }
+      ]
+    },
+    "involve": {
+      "label": "Agir",
+      "title": "Le changement commence par vous.",
+      "items": [
+        { "title": "Donner", "text": "Chaque don finance enquêtes, actions en justice et éducation.", "cta": "Faire un don" },
+        { "title": "S'engager", "text": "Rejoignez nos militants sur le terrain, en ligne et dans les communautés.", "cta": "Nous rejoindre" },
+        { "title": "Signer", "text": "Ajoutez votre voix à nos pétitions.", "cta": "Pétitions" },
+        { "title": "Essayer le végane", "text": "Notre guide rend le premier pas facile et savoureux.", "cta": "Le guide" }
+      ]
+    },
+    "newsletter": {
+      "title": "Restez au plus près du terrain.",
+      "text": "Les nouvelles de nos enquêtes, campagnes et victoires, directement dans votre boîte mail.",
+      "placeholder": "Votre adresse e-mail",
+      "cta": "S'inscrire",
+      "success": "C'est fait ! À bientôt dans votre boîte mail."
+    },
+    "social": {
+      "title": "Rejoignez la communauté.",
+      "text": "Partagez, commentez, faites passer le mot. Chaque partage amène une personne de plus dans le combat."
+    }
+  },
+  "campaigns": {
+    "index": {
+      "label": "Campagnes",
+      "title": "C'est ici que nous nous battons.",
+      "text": "Quatre campagnes, chacune née d'une enquête de terrain et tournée vers un changement réel de la loi, de l'industrie et des consciences."
+    },
+    "labels": {
+      "problem": "Le problème",
+      "action": "Ce que nous faisons",
+      "you": "Ce que vous pouvez faire",
+      "wins": "Ce que nous avons obtenu"
+    },
+    "items": {
+      "pigs": {
+        "status": "Nouveau",
+        "title": "Israël pour les cochons",
+        "short": "Mettre fin à l'industrie porcine en Israël.",
+        "tagline": "Soyez leurs anges.",
+        "intro": "Les cochons sont intelligents, curieux et sociables. En Israël, ils naissent, grandissent et partent à l'abattoir loin des regards. C'est précisément là que nous allons.",
+        "problem": [
+          "L'industrie porcine israélienne fonctionne en silence, presque sans regard public. Ce qui se passe dans les porcheries et les camions reste caché.",
+          "Nos enquêtes révèlent comment vivent et sont transportés les cochons, et portent ces faits devant le public, les décideurs et la justice."
+        ],
+        "action": [
+          "Envoyer des enquêteurs sur le terrain pour documenter et révéler",
+          "Défendre les cochons devant les tribunaux",
+          "Porter la vérité au public et aux décideurs"
+        ],
+        "you": [
+          "Donner pour financer les enquêteurs",
+          "Partager la campagne sur les réseaux",
+          "Devenir militant"
+        ],
+        "cta": "Devenez leur ange",
+        "ctaSecondary": "Site de la campagne"
+      },
+      "live-shipments": {
+        "status": "En cours",
+        "title": "Israël contre les transports d'animaux vivants",
+        "short": "Mettre fin aux importations d'animaux vivants en Israël.",
+        "tagline": "Vous êtes en route vers la liberté. Eux, vers l'enfer.",
+        "intro": "Veaux et agneaux arrivent en Israël par bateau après des jours de voyage, entassés, dans la chaleur et la saleté. Au bout, l'abattoir.",
+        "problem": [
+          "Le transport d'animaux vivants est l'une des façons les plus cruelles de déplacer des animaux. Beaucoup tombent malades, se blessent ou meurent en route.",
+          "La majorité des Israéliens s'y opposent. Il est temps que la loi le reflète."
+        ],
+        "action": [
+          "Documenter les transports, en tant qu'équipe de référence mondiale dans ce domaine",
+          "Agir à la Knesset et auprès des ministères pour arrêter les importations",
+          "Combattre la construction de nouvelles installations"
+        ],
+        "you": [
+          "Signer la pétition contre les transports d'animaux vivants",
+          "Partager la campagne « En route vers l'enfer »",
+          "Soutenir notre prochaine enquête"
+        ],
+        "wins": [
+          "Transport aérien d'animaux vivants vers Israël arrêté après notre enquête (décembre 2016)",
+          "72 % des Israéliens opposés aux transports d'animaux vivants",
+          "Installations bloquées à Ein Carmel, Ein Yahav et Sde Yoav"
+        ],
+        "cta": "Signer la pétition"
+      },
+      "free-sea": {
+        "status": "En cours",
+        "title": "Mer libre",
+        "short": "Mettre fin aux industries du homard et du poulpe en Israël.",
+        "tagline": "Silencieux ne veut pas dire insensible.",
+        "intro": "Poulpes, homards et poissons ressentent la douleur, comme le montre la recherche scientifique. Pourtant, ils ne sont presque pas protégés.",
+        "problem": [
+          "Les poulpes comptent parmi les créatures les plus intelligentes de la mer, et les homards sont souvent ébouillantés vivants.",
+          "Les importations de poisson en Israël augmentent sans véritable débat public sur leur coût pour les animaux et la mer."
+        ],
+        "action": [
+          "Agir contre les industries du homard et du poulpe en Israël",
+          "Mobiliser le public lors des consultations du ministère de l'Agriculture sur l'importation de poissons",
+          "Nettoyer les plages et sensibiliser à la protection de la mer"
+        ],
+        "you": [
+          "Ajouter votre voix aux pétitions",
+          "Rejoindre le prochain nettoyage de plage",
+          "Choisir une assiette sans animaux marins"
+        ],
+        "cta": "Ajoutez votre voix"
+      },
+      "food-for-climate": {
+        "status": "En cours",
+        "title": "Se nourrir pour le climat",
+        "short": "Révéler le lien entre élevage et crise climatique.",
+        "tagline": "Ce qui est dans l'assiette change le monde.",
+        "intro": "Selon l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO), l'élevage représente environ 14,5 % des émissions de gaz à effet de serre d'origine humaine. Changer d'alimentation est l'un des leviers les plus puissants à notre portée.",
+        "problem": [
+          "Les industries alimentaires animales consomment d'immenses quantités de terres, d'eau et d'énergie, et nuisent à la biodiversité.",
+          "Ce lien est à peine enseigné à l'école et rarement présent dans les plans climat des villes."
+        ],
+        "action": [
+          "Sensibiliser dans les écoles et les communautés à partir des rapports de l'ONU",
+          "Travailler avec les villes : Ashkelon, Tel-Aviv, Ashdod, Eilat et d'autres",
+          "Promouvoir la charte de l'alimentation végétale"
+        ],
+        "you": [
+          "Signer la charte de l'alimentation végétale",
+          "Télécharger le guide végane",
+          "Nous inviter dans votre école ou votre ville"
+        ],
+        "wins": [
+          "Plus de 2 000 signataires de la charte végétale",
+          "Sept villes partenaires en éducation environnementale",
+          "Des communautés ont renoncé aux animaux pour Lag BaOmer"
+        ],
+        "cta": "Le guide végane"
+      }
+    }
+  },
+  "about": {
+    "label": "Qui sommes-nous",
+    "title": "Nous sommes la voix des sans-voix.",
+    "text": "Freedom for Animals est une association israélienne enregistrée qui protège les animaux et l'environnement, sur le terrain, à la Knesset et dans les communautés.",
+    "story": {
+      "title": "Notre chemin",
+      "paras": [
+        "Nous croyons que tout être sensible mérite une vie sans souffrance. Cette conviction porte nos projets, tous tournés vers un même but : mettre fin à l'exploitation animale et à la destruction de l'environnement.",
+        "Notre approche repose sur l'amour, la compassion, la non-violence et la vérité. Nous nous inspirons de Léon Tolstoï et du Mahatma Gandhi, pour qui la morale d'une société se mesure à la façon dont elle traite les plus vulnérables.",
+        "Tout commence par les faits : des enquêtes de terrain qui montrent au public ce que l'industrie préfère cacher. Viennent ensuite la loi, les collectivités et l'éducation, jusqu'à ce que le changement atteigne la loi et l'assiette."
+      ]
+    },
+    "values": {
+      "title": "Nos valeurs",
+      "items": [
+        { "title": "Amour", "text": "Pour tous les animaux, sans hiérarchie." },
+        { "title": "Compassion", "text": "Y compris envers ceux qui ne nous ont pas encore rejoints." },
+        { "title": "Non-violence", "text": "Dans notre façon de lutter et dans le monde que nous bâtissons." },
+        { "title": "Vérité", "text": "Documentation, faits et transparence : nos outils les plus forts." }
+      ]
+    },
+    "partners": {
+      "title": "Un mouvement mondial",
+      "text": "Nous agissons aux côtés de la World Federation for Animals et dans les instances internationales, dont l'ONU."
+    },
+    "reports": {
+      "title": "Transparence",
+      "text": "Nos rapports annuels détaillent nos activités, nos résultats et l'utilisation des dons.",
+      "y2023": "Rapport annuel 2023",
+      "y2022": "Rapport annuel 2022"
+    }
+  },
+  "involved": {
+    "label": "Agir",
+    "title": "Le combat a besoin de vous.",
+    "text": "Pas besoin d'être expert pour changer le monde. Il suffit de commencer.",
+    "ways": [
+      { "id": "volunteer", "title": "Devenir militant", "text": "Manifestations, stands, réseaux sociaux, action locale : il y a une place pour chacun.", "cta": "Formulaire" },
+      { "id": "petitions", "title": "Ajouter votre voix", "text": "Chaque signature nous renforce face au gouvernement et à la Knesset.", "cta": "Pétitions" },
+      { "id": "vegan", "title": "Devenir végane", "text": "Un guide pratique, des recettes et des conseils pour bien commencer.", "cta": "Télécharger le guide" },
+      { "id": "share", "title": "Partager", "text": "Suivez-nous et faites connaître la vérité autour de vous.", "cta": "Nos réseaux" }
+    ],
+    "form": {
+      "title": "Envie de rejoindre nos militants ?",
+      "text": "Laissez vos coordonnées, nous vous recontacterons.",
+      "name": "Nom complet",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "interest": "Comment souhaitez-vous aider ?",
+      "interests": ["Terrain", "Réseaux sociaux et contenus", "Éducation et conférences", "Droit et politique", "Design et photo", "Autre"],
+      "message": "Parlez-nous un peu de vous",
+      "submit": "Envoyer"
+    }
+  },
+  "donate": {
+    "label": "Faire un don",
+    "title": "Chaque shekel est un pas vers la liberté.",
+    "text": "Vos dons sont notre force. Ils financent les enquêtes, les actions en justice et l'éducation, et garantissent notre indépendance.",
+    "once": "Ponctuel",
+    "monthly": "Mensuel",
+    "other": "Autre montant",
+    "currency": "₪",
+    "cta": "Continuer vers le don",
+    "secure": "Le paiement s'effectue sur une plateforme de dons sécurisée.",
+    "impactTitle": "Ce que votre don rend possible",
+    "impact": [
+      { "title": "Enquêtes", "text": "Enquêteurs de terrain, matériel de tournage et déplacements." },
+      { "title": "Justice", "text": "Recours, conseil juridique et travail avec la Knesset." },
+      { "title": "Éducation", "text": "Conférences, ateliers et supports pour écoles et communautés." }
+    ],
+    "pigsTitle": "Vous voulez aider directement les cochons ?",
+    "pigsText": "La campagne « Soyez leurs anges » finance des enquêteurs et des actions en justice pour les cochons d'Israël.",
+    "pigsCta": "Donner à la campagne"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Parlons-en.",
+    "text": "Questions, partenariats, demandes presse ou signalement de maltraitance : nous sommes là.",
+    "form": {
+      "name": "Nom complet",
+      "email": "E-mail",
+      "subject": "Sujet",
+      "message": "Message",
+      "submit": "Envoyer"
+    },
+    "details": "Coordonnées",
+    "media": "Presse : images, enquêtes et porte-parole disponibles sur demande."
+  },
+  "accessibility": {
+    "title": "Déclaration d'accessibilité",
+    "paras": [
+      "Freedom for Animals s'engage à offrir un accès égal à tous. Ce site vise la norme israélienne 5568 et le niveau AA des WCAG 2.1.",
+      "Le site offre : navigation complète au clavier, lien « Aller au contenu », contraste élevé, textes alternatifs, compatibilité avec les lecteurs d'écran, agrandissement du texte et respect du réglage « réduire les animations ».",
+      "Si vous rencontrez un problème d'accessibilité, écrivez-nous à l'adresse ci-dessous : nous le corrigerons."
+    ],
+    "updated": "Dernière mise à jour : décembre 2026"
+  },
+  "notFound": {
+    "title": "Cette page a pris la clé des champs.",
+    "text": "Nous n'avons pas trouvé ce que vous cherchiez, mais il existe bien d'autres façons d'aider.",
+    "cta": "Retour à l'accueil"
+  },
+  "footer": {
+    "about": "Association à but non lucratif pour la protection des animaux et de l'environnement en Israël.",
+    "explore": "Explorer",
+    "rights": "Tous droits réservés, Freedom for Animals",
+    "a11y": "Accessibilité"
+  }
+}
