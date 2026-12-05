@@ -1,0 +1,54 @@
+{
+  "labels": {
+    "facts": "By the numbers",
+    "investigations": "Exposés",
+    "watch": "Watch the footage",
+    "follow": "Campaign channels",
+    "volunteer": "Volunteer for the campaign"
+  },
+  "item": {
+    "status": "Flagship",
+    "title": "Israel Against Live Shipments",
+    "short": "Ending live animal imports to Israel.",
+    "tagline": "You're on your way to freedom. They're on their way to hell.",
+    "intro": "Every year, hundreds of thousands of animals, mostly lambs and calves, are shipped to Israel from distant countries on voyages that can last weeks at sea. At the end, slaughter awaits.",
+    "facts": [
+      { "value": "100,000s", "label": "animals imported alive into Israel every year" },
+      { "value": "Weeks", "label": "at sea: crowded, hot and filthy" },
+      { "value": "8 days", "label": "in quarantine on arrival, then feedlots and slaughter" },
+      { "value": "Hundreds", "label": "of deaths a year in Ministry of Agriculture reports, and the real figures are higher" }
+    ],
+    "problem": [
+      "Animals are crammed onto ships and exposed to disease, injury and death. Bodies of calves and lambs thrown overboard have been found in the Mediterranean and on its shores.",
+      "Our footage from unloading shows violence in almost every encounter between workers and animals: beating with hands and feet, iron rods, spikes and electric prods.",
+      "After quarantine most go to feedlots, where we documented severe neglect: animals lying in faeces, injured, without enough water or shade. Quarantine stations also harm nearby residents through smell, pests and groundwater pollution, and Dr Lynn Simpson, an Australian vet who sailed on dozens of voyages, warns of diseases that pass from animals to people."
+    ],
+    "action": [
+      "Documenting transport, unloading, quarantine stations and feedlots, and putting the footage before the public",
+      "Keeping regular contact with Knesset members from coalition and opposition, and presenting data and footage to Knesset committees",
+      "Working in exporting countries too, including a day of meetings with most parties in Portugal's parliament",
+      "Opposing new quarantine stations and supporting petitions to the High Court",
+      "Protests, street performances and petitions across Israel"
+    ],
+    "investigations": [
+      { "when": "December 2016", "title": "10% died on one flight", "text": "A flight carrying 1,200 young calves from Hungary stopped in Athens for repairs. We revealed that more than 100 calves died on the way, and after the exposé live animal flights to Israel were stopped." },
+      { "when": "June 2015", "title": "Calf falls from a truck at the port", "text": "We filmed a very young calf falling from a truck inside Haifa port.", "video": "https://www.youtube.com/watch?v=qHHHkudzWHA" },
+      { "when": "May 2015", "title": "Abuse of a calf from Australia", "text": "A calf too frightened to leave the ship for the truck was brutally beaten and stabbed, and its tail was broken.", "video": "https://www.youtube.com/watch?v=dux6MvNotQ0" }
+    ],
+    "you": [
+      "Sign the petition against live shipments",
+      "Volunteer for the campaign",
+      "Follow the campaign and share the footage",
+      "Donate to fund the next investigation"
+    ],
+    "wins": [
+      "Live animal flights to Israel stopped after our investigation (December 2016)",
+      "New quarantine stations and facilities at Ein Carmel, Ein Yahav and Sde Yoav blocked",
+      "The Ramla quarantine station closed after a High Court petition",
+      "72% of Israelis oppose live shipments"
+    ],
+    "cta": "Sign the petition",
+    "ctaSecondary": "Campaign website",
+    "credit": "Information and photos courtesy of Israel Against Live Shipments, our flagship project."
+  }
+}

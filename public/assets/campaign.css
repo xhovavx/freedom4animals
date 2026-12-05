@@ -1,0 +1,43 @@
+/* Campaign page extras: facts band, exposés, campaign channels, credit line */
+
+.camp-facts { background: var(--ink); color: var(--white); padding-block: clamp(56px, 7vw, 96px); }
+.camp-facts .label { color: var(--accent); }
+.camp-facts-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-block-start: 2px solid rgba(255, 255, 255, .18); }
+.camp-facts-grid li { display: grid; gap: 10px; align-content: start; padding-block: 26px 10px; padding-inline: 0 22px; }
+.camp-facts-grid li + li { border-inline-start: 2px solid rgba(255, 255, 255, .18); padding-inline-start: 22px; }
+.fact-value { font-size: clamp(2.2rem, 4.4vw, 4rem); font-weight: 900; line-height: .95; letter-spacing: -.03em; color: var(--accent); }
+.fact-label { font-size: 1.02rem; color: rgba(255, 255, 255, .82); max-width: 30ch; }
+
+.camp-inv { background: var(--cream); padding-block: clamp(70px, 9vw, 130px); }
+.camp-inv-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
+.camp-inv-media { position: sticky; top: 100px; }
+.camp-inv-photo { aspect-ratio: 4 / 5; border-radius: var(--r-lg); box-shadow: var(--shadow); }
+.camp-inv .h2 { margin-block-end: 28px; }
+.inv-list { display: grid; gap: 14px; }
+.inv-list li {
+  background: var(--white); border-radius: var(--r); padding: 26px 28px; display: grid; gap: 10px;
+  border-inline-start: 6px solid var(--rust);
+}
+.inv-list .win-when { color: var(--green-d); }
+.inv-list .link-arrow { justify-self: start; font-size: .95rem; }
+
+.camp-follow { font-weight: 700; margin-block-start: 8px; color: var(--accent); }
+.camp-col-you .btn-lime { margin-block-start: 6px; }
+
+.camp-credit { font-size: .95rem; opacity: .75; padding-block: 0 40px; }
+.camp-credit a { font-weight: 700; }
+
+.camp-wins-list:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); }
+
+@media (max-width: 860px) {
+  .camp-wins-list:has(> li:nth-child(4):last-child) { grid-template-columns: 1fr; }
+  .camp-facts-grid { grid-template-columns: 1fr 1fr; }
+  .camp-facts-grid li:nth-child(3) { border-inline-start: 0; padding-inline-start: 0; }
+  .camp-inv-grid { grid-template-columns: 1fr; }
+  .camp-inv-media { position: static; }
+  .camp-inv-photo { aspect-ratio: 16 / 10; }
+}
+@media (max-width: 480px) {
+  .camp-facts-grid { grid-template-columns: 1fr; }
+  .camp-facts-grid li + li { border-inline-start: 0; padding-inline-start: 0; border-block-start: 1px solid rgba(255, 255, 255, .14); }
+}

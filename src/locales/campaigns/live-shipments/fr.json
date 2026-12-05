@@ -1,0 +1,54 @@
+{
+  "labels": {
+    "facts": "En chiffres",
+    "investigations": "Révélations",
+    "watch": "Voir les images",
+    "follow": "La campagne sur les réseaux",
+    "volunteer": "Devenir bénévole"
+  },
+  "item": {
+    "status": "Projet phare",
+    "title": "Israël contre les transports d'animaux vivants",
+    "short": "Mettre fin aux importations d'animaux vivants en Israël.",
+    "tagline": "Vous êtes en route vers la liberté. Eux, vers l'enfer.",
+    "intro": "Chaque année, des centaines de milliers d'animaux, surtout des agneaux et des veaux, arrivent en Israël par bateau depuis des pays lointains, après des semaines en mer. Au bout, l'abattoir.",
+    "facts": [
+      { "value": "Des centaines de milliers", "label": "d'animaux importés vivants en Israël chaque année" },
+      { "value": "Des semaines", "label": "en mer, entassés, dans la chaleur et la saleté" },
+      { "value": "8 jours", "label": "de quarantaine à l'arrivée, puis l'engraissement et l'abattoir" },
+      { "value": "Des centaines", "label": "de morts par an selon le ministère de l'Agriculture, et la réalité est pire" }
+    ],
+    "problem": [
+      "Les animaux sont entassés sur les navires, exposés aux maladies, aux blessures et à la mort. Des corps de veaux et d'agneaux jetés par-dessus bord ont été retrouvés en Méditerranée et sur ses plages.",
+      "Nos images du déchargement montrent de la violence presque à chaque contact entre ouvriers et animaux : coups de poing et de pied, barres de fer, piques et aiguillons électriques.",
+      "Après la quarantaine, la plupart partent en centres d'engraissement, où nous avons filmé une négligence grave : animaux couchés dans leurs excréments, blessés, sans assez d'eau ni d'ombre. Les stations de quarantaine nuisent aussi aux riverains (odeurs, nuisibles, pollution des nappes), et la Dre Lynn Simpson, vétérinaire australienne qui a accompagné des dizaines de traversées, alerte sur les maladies transmissibles à l'humain."
+    ],
+    "action": [
+      "Documenter transports, déchargements, quarantaines et centres d'engraissement, et montrer ces images au public",
+      "Rester en contact avec des députés de la majorité comme de l'opposition et présenter nos données en commission à la Knesset",
+      "Agir dans les pays exportateurs, dont une journée de rencontres avec la plupart des partis du parlement portugais",
+      "S'opposer aux nouvelles stations de quarantaine et soutenir les recours devant la Cour suprême",
+      "Manifestations, performances de rue et pétitions dans tout le pays"
+    ],
+    "investigations": [
+      { "when": "Décembre 2016", "title": "10 % de morts sur un vol", "text": "Un avion transportant 1 200 jeunes veaux depuis la Hongrie a fait escale à Athènes pour réparation. Nous avons révélé que plus de 100 veaux étaient morts en route, et le transport aérien d'animaux vivants vers Israël a ensuite été arrêté." },
+      { "when": "Juin 2015", "title": "Un veau tombe d'un camion au port", "text": "Nous avons filmé un tout jeune veau tombant d'un camion dans le port de Haïfa.", "video": "https://www.youtube.com/watch?v=qHHHkudzWHA" },
+      { "when": "Mai 2015", "title": "Maltraitance d'un veau venu d'Australie", "text": "Un veau trop effrayé pour quitter le navire a été violemment battu et piqué, et sa queue a été cassée.", "video": "https://www.youtube.com/watch?v=dux6MvNotQ0" }
+    ],
+    "you": [
+      "Signer la pétition contre les transports d'animaux vivants",
+      "Devenir bénévole pour la campagne",
+      "Suivre la campagne et partager les images",
+      "Donner pour financer la prochaine enquête"
+    ],
+    "wins": [
+      "Transport aérien d'animaux vivants vers Israël arrêté après notre enquête (décembre 2016)",
+      "Nouvelles installations bloquées à Ein Carmel, Ein Yahav et Sde Yoav",
+      "La station de quarantaine de Ramla fermée après un recours devant la Cour suprême",
+      "72 % des Israéliens opposés aux transports d'animaux vivants"
+    ],
+    "cta": "Signer la pétition",
+    "ctaSecondary": "Site de la campagne",
+    "credit": "Informations et photos : Israël contre les transports d'animaux vivants, notre projet phare."
+  }
+}
