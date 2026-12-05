@@ -31,6 +31,22 @@ const dicts = Object.fromEntries(
   cfg.locales.map((l) => [l.code, JSON.parse(fs.readFileSync(path.join(root, 'src/locales', `${l.code}.json`), 'utf8'))])
 );
 
+// Campaign content files: src/locales/campaigns/<slug>/<lang>.json hold { labels, item }.
+// They are merged over the main locale file, so each campaign's text can live in its own file.
+const campaignsDir = path.join(root, 'src/locales/campaigns');
+if (fs.existsSync(campaignsDir)) {
+  for (const slug of fs.readdirSync(campaignsDir)) {
+    for (const l of cfg.locales) {
+      const file = path.join(campaignsDir, slug, `${l.code}.json`);
+      if (!fs.existsSync(file)) continue;
+      const { labels = {}, item } = JSON.parse(fs.readFileSync(file, 'utf8'));
+      const c = (dicts[l.code].campaigns ||= {});
+      c.labels = { ...(c.labels || {}), ...labels };
+      if (item) (c.items ||= {})[slug] = item;
+    }
+  }
+}
+
 const get = (obj, key) => key.split('.').reduce((o, k) => (o == null ? undefined : o[k]), obj);
 const missing = {};
 

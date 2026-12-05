@@ -29,13 +29,13 @@ const photo = (src, alt = '', cls = '', loading = 'lazy') =>
 
 export const CAMPAIGNS = [
   { slug: 'pigs', img: 'pigHero', theme: 'blush', link: 'pigsCampaign' },
-  { slug: 'live-shipments', img: 'shipments', theme: 'rust', link: 'livePetition' },
+  { slug: 'live-shipments', img: 'shipments', invImg: 'shipmentsInv', theme: 'rust', link: 'livePetition' },
   { slug: 'free-sea', img: 'beach', theme: 'sea', link: 'petitions' },
   { slug: 'food-for-climate', img: 'climate', theme: 'leaf', link: 'veganGuide' },
 ];
 
-const socialList = (cfg, cls = '') =>
-  `<ul class="social ${cls}">${cfg.social
+const socialList = (cfg, cls = '', list = cfg.social) =>
+  `<ul class="social ${cls}">${list
     .map((s) => `<li><a href="${esc(s.url)}" ${ext(s.label)}>${socialIcons[s.id] || ''}</a></li>`)
     .join('')}</ul>`;
 
@@ -93,6 +93,7 @@ export function layout(ctx, { title, description, body, pageClass = '', image })
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,700;0,800;0,900;1,800&display=swap">
   <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/campaign.css">
   <script src="/config.js" defer></script>
   <script src="/assets/main.js" defer></script>
 </head>
@@ -423,8 +424,11 @@ export function campaignPage(ctx, c) {
   const k = `campaigns.items.${c.slug}`;
   const L = (x) => t('campaigns.labels.' + x);
   const wins = tl(k + '.wins', true);
-  const hasSecondary = ctx.has(k + '.ctaSecondary');
+  const site = (cfg.campaignSites || {})[c.slug];
+  const hasSecondary = site && ctx.has(k + '.ctaSecondary');
   const primaryHref = c.slug === 'pigs' ? cfg.links.pigsCampaign : cfg.links[c.link];
+  const facts = tl(k + '.facts', true);
+  const investigations = tl(k + '.investigations', true);
   const others = CAMPAIGNS.filter((o) => o.slug !== c.slug);
 
   const body = `
@@ -444,10 +448,21 @@ export function campaignPage(ctx, c) {
         <div class="camp-cta-card theme-${c.theme} reveal">
           <a class="btn btn-ink btn-lg btn-block" href="${primaryHref}" target="_blank" rel="noopener">${c.slug === 'pigs' ? I.heart : ''} ${esc(t(k + '.cta'))} ${I.arrow}</a>
           <a class="btn btn-ghost btn-lg btn-block" href="${href('donate/')}">${esc(t('common.donateNow'))}</a>
-          ${hasSecondary ? `<a class="link-arrow" href="${cfg.links.pigsCampaign}" target="_blank" rel="noopener">${esc(t(k + '.ctaSecondary'))} ${I.arrow}</a>` : ''}
+          ${hasSecondary ? `<a class="link-arrow" href="${site.url}" target="_blank" rel="noopener">${esc(t(k + '.ctaSecondary'))} ${I.arrow}</a>` : ''}
         </div>
       </div>
     </section>
+
+    ${
+      facts.length
+        ? `<section class="camp-facts theme-${c.theme}">
+      <div class="wrap">
+        <h2 class="label">${esc(L('facts'))}</h2>
+        <ul class="camp-facts-grid">${facts.map((f, i) => `<li class="reveal" style="--d:${i * 70}ms"><span class="fact-value">${esc(f.value)}</span><span class="fact-label">${esc(f.label)}</span></li>`).join('')}</ul>
+      </div>
+    </section>`
+        : ''
+    }
 
     <section class="camp-detail">
       <div class="wrap camp-cols">
@@ -462,9 +477,29 @@ export function campaignPage(ctx, c) {
         <article class="camp-col camp-col-you theme-${c.theme} reveal">
           <h2 class="label">${esc(L('you'))}</h2>
           <ol class="num-list">${tl(k + '.you').map((p) => `<li><span>${esc(p)}</span></li>`).join('')}</ol>
+          ${site && site.volunteer ? `<a class="btn btn-lime btn-block" href="${site.volunteer}" target="_blank" rel="noopener">${esc(t('campaigns.labels.volunteer'))} ${I.arrow}</a>` : ''}
+          ${site && site.social ? `<p class="camp-follow">${esc(L('follow'))}</p>${socialList(cfg, 'social-light', site.social)}` : ''}
         </article>
       </div>
     </section>
+
+    ${
+      investigations.length
+        ? `<section class="camp-inv">
+      <div class="wrap camp-inv-grid">
+        <div class="camp-inv-media reveal">${photo(cfg.images[c.invImg] || cfg.images[c.img], '', 'camp-inv-photo')}</div>
+        <div>
+          <h2 class="h2">${esc(L('investigations'))}</h2>
+          <ol class="inv-list">${investigations
+            .map(
+              (v, i) => `<li class="reveal" style="--d:${i * 80}ms"><span class="win-when">${esc(v.when)}</span><h3 class="h3">${esc(v.title)}</h3><p>${esc(v.text)}</p>${v.video ? `<a class="link-arrow" href="${esc(v.video)}" target="_blank" rel="noopener">${esc(L('watch'))} ${I.arrow}</a>` : ''}</li>`
+            )
+            .join('')}</ol>
+        </div>
+      </div>
+    </section>`
+        : ''
+    }
 
     ${
       wins.length
@@ -474,6 +509,12 @@ export function campaignPage(ctx, c) {
         <ul class="camp-wins-list">${wins.map((w, i) => `<li class="reveal" style="--d:${i * 80}ms">${I.check}<span>${esc(w)}</span></li>`).join('')}</ul>
       </div>
     </section>`
+        : ''
+    }
+
+    ${
+      ctx.has(k + '.credit')
+        ? `<p class="wrap camp-credit">${esc(t(k + '.credit'))}${site ? ` <a href="${site.url}" target="_blank" rel="noopener" dir="ltr">${esc(site.url.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : ''}</p>`
         : ''
     }
 

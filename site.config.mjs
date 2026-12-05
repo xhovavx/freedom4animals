@@ -60,7 +60,9 @@ export default {
     pigInv1: 'https://pigs.freedom4animals.org/assets/investigation-pigs1-BdGxRmWZ.webp',
     pigInv2: 'https://pigs.freedom4animals.org/assets/investigation-pigs2-Dj-Cf7En.webp',
     farm: 'https://freedom4animals.org/wp-content/uploads/2024/07/FARM-ANIMALS.jpg',
-    shipments: 'https://freedom4animals.org/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-13-at-11.41.30.jpeg',
+    shipments: 'https://static.wixstatic.com/media/ecd25a_4e96661b4b7243b09c9c2dc1fd7b2c36~mv2_d_1920_1280_s_2.jpg',
+    shipmentsInv: 'https://static.wixstatic.com/media/ecd25a_8f52a19028374b9e936114a877681ceb~mv2.jpg',
+    shipmentsBanner: 'https://freedom4animals.org/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-13-at-11.41.30.jpeg',
     investigations: 'https://freedom4animals.org/wp-content/uploads/2024/07/חופש-לבעלי-החיים-תחקירים.jpg',
     legislation: 'https://freedom4animals.org/wp-content/uploads/2024/07/חופש-לבעלי-החיים-חקיקה-ולוביזם.jpg',
     education: 'https://freedom4animals.org/wp-content/uploads/2024/07/חופש-לבעלי-החיים-חינוך-למען-הסביבה-והחי.jpg',
@@ -69,6 +71,21 @@ export default {
     fishReport: 'https://freedom4animals.org/wp-content/uploads/2025/03/דוח-עמותת-חופש-לבעלי-החיים-על-יבוא-דגים.jpg',
     report2023: 'https://freedom4animals.org/wp-content/uploads/2024/08/דוח-2023.jpg',
     report2022: 'https://freedom4animals.org/wp-content/uploads/2024/08/דוח-לשנת-2022.jpg',
+  },
+
+  // Campaigns that have their own website and channels (shown on the campaign page).
+  campaignSites: {
+    pigs: { url: 'https://pigs.freedom4animals.org' },
+    'live-shipments': {
+      url: 'https://www.shiptohell.org',
+      volunteer: 'https://docs.google.com/forms/d/17UNrgqcV7Zv-0RQY7yIbIDrkGGvwvCU3FTy7C89I42Q/viewform',
+      social: [
+        { id: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/IsraelAgainstLiveShipments/' },
+        { id: 'instagram', label: 'Instagram', url: 'https://www.instagram.com/israel.against.live.shipments/' },
+        { id: 'youtube', label: 'YouTube', url: 'https://www.youtube.com/channel/UCgJDxkpeS6bVr2Dh3GsHSjw' },
+        { id: 'x', label: 'X', url: 'https://twitter.com/BanLivExport_IL' },
+      ],
+    },
   },
 
   // Donation amounts shown on the donate page (₪), same as the pigs campaign.
