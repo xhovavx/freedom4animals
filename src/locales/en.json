@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "siteName": "Freedom for Animals",
+    "description": "Freedom for Animals is an Israeli nonprofit that investigates, legislates and educates until animals in Israel live free from suffering. Investigations, campaigns and public action for animals and the planet."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "campaigns": "Campaigns",
+    "involved": "Get involved",
+    "donate": "Donate",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "language": "Language"
+  },
+  "common": {
+    "donate": "Donate",
+    "donateNow": "Donate now",
+    "learnMore": "Learn more",
+    "readMore": "Read more",
+    "allCampaigns": "All campaigns",
+    "newCampaign": "New campaign",
+    "backToCampaigns": "Back to campaigns",
+    "follow": "Follow us",
+    "email": "Email",
+    "phone": "Phone",
+    "section46": "Freedom for Animals is recognised under Section 46 of the Israeli Income Tax Ordinance: donations from Israeli taxpayers qualify for a tax credit.",
+    "sending": "Sending…",
+    "sent": "Thank you! We got your message and will be in touch soon.",
+    "error": "Something went wrong. Please try again, or email us directly.",
+    "required": "Required",
+    "opensNew": "(opens in a new tab)"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Freedom for Animals · Israel",
+      "line1": "Freedom",
+      "line2": "for everyone",
+      "highlight": "who can feel.",
+      "sub": "We expose what the industry hides, change the law and teach a different way to eat, until animals in Israel live free from suffering.",
+      "ctaPrimary": "Join the fight",
+      "ctaSecondary": "Our campaigns"
+    },
+    "ticker": [
+      "Live animal flights to Israel: stopped",
+      "72% of Israelis oppose live shipments",
+      "3 live-shipment facilities: blocked",
+      "2,000+ signed the plant-based pledge",
+      "10,000+ people reached in the periphery",
+      "7 partner cities for environmental education"
+    ],
+    "spotlight": {
+      "kicker": "Israel for the Pigs",
+      "title": "Be their angels.",
+      "quote": "I need an angel.",
+      "text": "Pigs in Israel live and die far from public view. Your gift sends our investigators into the field and lets us fight for them in court.",
+      "cta": "Become their angel",
+      "secondary": "About the campaign"
+    },
+    "mission": {
+      "label": "Who we are",
+      "title": "Love. Compassion. Nonviolence. Truth.",
+      "text": "Freedom for Animals is a registered nonprofit running projects to protect animals and the environment. We hold zero tolerance for animal exploitation and environmental destruction. We draw on Tolstoy and Gandhi, and we believe lasting change is built on truth.",
+      "cta": "Our story"
+    },
+    "stats": {
+      "label": "Impact",
+      "title": "Change you can measure.",
+      "items": [
+        { "value": "2016", "label": "The year live animal flights to Israel stopped, after our investigation" },
+        { "value": "72%", "label": "of Israelis oppose live animal shipments" },
+        { "value": "10,000+", "label": "people in Israel's periphery we met face to face" },
+        { "value": "2,000+", "label": "people signed the plant-based food pledge" },
+        { "value": "7", "label": "partner cities for environmental education" },
+        { "value": "3", "label": "new live-shipment facilities blocked" }
+      ]
+    },
+    "campaigns": {
+      "label": "Our campaigns",
+      "title": "Four fronts. One goal.",
+      "text": "Every campaign starts with an investigation, is backed by legislation, and reaches the public."
+    },
+    "approach": {
+      "label": "How we work",
+      "title": "From the field, to the Knesset, to your plate.",
+      "items": [
+        { "title": "Investigations", "text": "Our investigators document animal transport and cruelty and expose the pig industry. We are one of the world's leading teams investigating live transport." },
+        { "title": "Law and lobbying", "text": "We push for legislation, advise local authorities on environmental issues and work internationally, including at the UN." },
+        { "title": "Education and community", "text": "Using UN reports, we connect food industries to the climate crisis in schools, city halls and communities across Israel." }
+      ]
+    },
+    "wins": {
+      "label": "Victories",
+      "title": "When we act together, things move.",
+      "items": [
+        { "when": "December 2016", "title": "Flights grounded", "text": "After our investigation, air transport of live animals to Israel was stopped." },
+        { "when": "2017–2018", "title": "The public is with us", "text": "A survey found 72% of Israelis oppose live shipments." },
+        { "when": "North and south", "title": "Facilities never built", "text": "We helped prevent new live-shipment facilities at Ein Carmel, Ein Yahav and Sde Yoav." },
+        { "when": "In communities", "title": "Celebrations without animals", "text": "Communities stopped using animals in festivities such as Lag BaOmer events." },
+        { "when": "2025", "title": "A voice for fish", "text": "We mobilised the public to speak up in the Ministry of Agriculture's hearing on which fish species may be imported." },
+        { "when": "2026", "title": "Be their angels", "text": "We launched a national campaign for the pigs of Israel." }
+      ]
+    },
+    "involve": {
+      "label": "Get involved",
+      "title": "Change starts with you.",
+      "items": [
+        { "title": "Donate", "text": "Every gift funds investigations, legal action and education.", "cta": "Give" },
+        { "title": "Volunteer", "text": "Join our activists in the field, online and in the community.", "cta": "Join us" },
+        { "title": "Sign", "text": "Add your voice to our petitions.", "cta": "Petitions" },
+        { "title": "Try vegan", "text": "Our guide makes starting easy and delicious.", "cta": "Get the guide" }
+      ]
+    },
+    "newsletter": {
+      "title": "Stay close to the frontline.",
+      "text": "News from our investigations, campaigns and victories, straight to your inbox.",
+      "placeholder": "Your email address",
+      "cta": "Subscribe",
+      "success": "You're in! See you in your inbox."
+    },
+    "social": {
+      "title": "Join the community.",
+      "text": "Share, comment, spread the word. Every share brings one more person into the fight."
+    }
+  },
+  "campaigns": {
+    "index": {
+      "label": "Campaigns",
+      "title": "This is where we fight.",
+      "text": "Four campaigns, each born from an investigation in the field and aimed at real change in law, industry and public awareness."
+    },
+    "labels": {
+      "problem": "The problem",
+      "action": "What we do",
+      "you": "What you can do",
+      "wins": "What we've won"
+    },
+    "items": {
+      "pigs": {
+        "status": "New",
+        "title": "Israel for the Pigs",
+        "short": "Ending the pig industry in Israel.",
+        "tagline": "Be their angels.",
+        "intro": "Pigs are smart, curious, social animals. In Israel they are born, raised and sent to slaughter far from public view, and that is exactly where we go.",
+        "problem": [
+          "Israel's pig industry operates quietly, with almost no public scrutiny. What happens inside the barns and trucks stays inside.",
+          "Our investigations expose how pigs live and how they are transported, and bring it to the public, to decision makers and to the courts."
+        ],
+        "action": [
+          "Sending investigators into the field to document and expose",
+          "Fighting for pigs in court",
+          "Bringing the truth to the public and to decision makers"
+        ],
+        "you": [
+          "Donate to fund investigators in the field",
+          "Share the campaign on social media",
+          "Join us as an activist"
+        ],
+        "cta": "Become their angel",
+        "ctaSecondary": "Campaign site"
+      },
+      "live-shipments": {
+        "status": "Active",
+        "title": "Israel Against Live Shipments",
+        "short": "Ending live animal imports to Israel.",
+        "tagline": "You're on your way to freedom. They're on their way to hell.",
+        "intro": "Calves and lambs are shipped to Israel on voyages lasting days: crowded, hot and filthy. At the end, slaughter awaits.",
+        "problem": [
+          "Live shipment is one of the cruellest ways to move animals. Many fall sick, are injured or die on the way.",
+          "Most Israelis oppose it. It is time the law reflected that."
+        ],
+        "action": [
+          "Documenting transport and shipments, as one of the world's leading teams in this field",
+          "Working in the Knesset and with ministries to end the imports",
+          "Fighting the construction of new live-shipment facilities"
+        ],
+        "you": [
+          "Sign the petition against live shipments",
+          "Share the \"On their way to hell\" campaign",
+          "Support our next investigation"
+        ],
+        "wins": [
+          "Live animal flights to Israel stopped after our investigation (December 2016)",
+          "72% of Israelis oppose live shipments",
+          "Facilities at Ein Carmel, Ein Yahav and Sde Yoav blocked"
+        ],
+        "cta": "Sign the petition"
+      },
+      "free-sea": {
+        "status": "Active",
+        "title": "Free Sea",
+        "short": "Ending the lobster and octopus industries in Israel.",
+        "tagline": "Silent doesn't mean they don't feel.",
+        "intro": "Octopuses, lobsters and fish feel pain, as scientific research shows. Yet they remain almost entirely unprotected.",
+        "problem": [
+          "Octopuses are among the most intelligent creatures in the sea, and lobsters are often boiled alive.",
+          "Fish imports to Israel keep expanding, with no real public debate about the cost to animals and to the sea."
+        ],
+        "action": [
+          "Campaigning against the lobster and octopus industries in Israel",
+          "Mobilising the public for Ministry of Agriculture hearings on fish imports",
+          "Cleaning beaches and teaching ocean protection"
+        ],
+        "you": [
+          "Add your voice to our petitions",
+          "Join the next beach clean-up",
+          "Choose a plate without sea animals"
+        ],
+        "cta": "Add your voice"
+      },
+      "food-for-climate": {
+        "status": "Active",
+        "title": "Food for the Climate",
+        "short": "Exposing the link between animal agriculture and the climate crisis.",
+        "tagline": "What's on your plate changes the world.",
+        "intro": "According to the UN Food and Agriculture Organization (FAO), livestock accounts for about 14.5% of human-caused greenhouse gas emissions. Changing what we eat is one of the strongest steps we can take.",
+        "problem": [
+          "Animal food industries use vast amounts of land, water and energy, and harm biodiversity.",
+          "This link is barely taught in schools and rarely appears in local climate plans."
+        ],
+        "action": [
+          "Educating in schools and communities based on UN reports",
+          "Working with cities including Ashkelon, Tel Aviv, Ashdod and Eilat",
+          "Promoting the plant-based food pledge"
+        ],
+        "you": [
+          "Sign the plant-based food pledge",
+          "Download the vegan guide",
+          "Invite us to speak at your school or city"
+        ],
+        "wins": [
+          "More than 2,000 people signed the plant-based food pledge",
+          "Seven partner cities for environmental education",
+          "Communities stopped using animals in Lag BaOmer celebrations"
+        ],
+        "cta": "Get the vegan guide"
+      }
+    }
+  },
+  "about": {
+    "label": "About",
+    "title": "We are the voice of those without one.",
+    "text": "Freedom for Animals is a registered Israeli nonprofit protecting animals and the environment in the field, in the Knesset and in the community.",
+    "story": {
+      "title": "Our path",
+      "paras": [
+        "We believe every being who can feel deserves a life without suffering. That belief drives several projects with a single aim: ending animal exploitation and environmental destruction.",
+        "Our approach rests on love, compassion, nonviolence and truth. We take inspiration from Leo Tolstoy and Mahatma Gandhi, who believed a society's morality is measured by how it treats the most vulnerable.",
+        "We start with facts: field investigations that show the public what the industry would rather hide. From there we move to legislation, local authorities and education, until change reaches the law and the plate."
+      ]
+    },
+    "values": {
+      "title": "Our values",
+      "items": [
+        { "title": "Love", "text": "For all animals, without hierarchy." },
+        { "title": "Compassion", "text": "Including for those not yet on the journey." },
+        { "title": "Nonviolence", "text": "In how we fight, and in the world we build." },
+        { "title": "Truth", "text": "Documentation, facts and transparency are our strongest tools." }
+      ]
+    },
+    "partners": {
+      "title": "Part of a global movement",
+      "text": "We work alongside the World Federation for Animals and in international forums, including the UN."
+    },
+    "reports": {
+      "title": "Transparency",
+      "text": "Our annual reports detail our activity, our achievements and how donations are used.",
+      "y2023": "Annual report 2023",
+      "y2022": "Annual report 2022"
+    }
+  },
+  "involved": {
+    "label": "Get involved",
+    "title": "The fight needs you.",
+    "text": "You don't have to be an expert to change the world. You just have to start.",
+    "ways": [
+      { "id": "volunteer", "title": "Become an activist", "text": "Protests, street stands, social media and community work: there's a place for everyone.", "cta": "Sign-up form" },
+      { "id": "petitions", "title": "Add your voice", "text": "Every signature strengthens us before the government and the Knesset.", "cta": "Petitions" },
+      { "id": "vegan", "title": "How to go vegan", "text": "A practical guide, recipes and tips for an easy start.", "cta": "Download the guide" },
+      { "id": "share", "title": "Share", "text": "Follow us and spread the truth to everyone you know.", "cta": "Our channels" }
+    ],
+    "form": {
+      "title": "Want to join our activists?",
+      "text": "Leave your details and we'll get back to you.",
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "interest": "How would you like to help?",
+      "interests": ["Fieldwork", "Social media and content", "Education and talks", "Law and policy", "Design and photography", "Other"],
+      "message": "Tell us a little about yourself",
+      "submit": "Send"
+    }
+  },
+  "donate": {
+    "label": "Donate",
+    "title": "Every shekel is a step toward freedom.",
+    "text": "Your donations are our strength. They fund field investigations, legal battles and education, and keep us independent.",
+    "once": "One-time",
+    "monthly": "Monthly",
+    "other": "Other amount",
+    "currency": "₪",
+    "cta": "Continue to donate",
+    "secure": "Payment is processed on a secure donation platform.",
+    "impactTitle": "What your gift makes possible",
+    "impact": [
+      { "title": "Investigations", "text": "Field investigators, recording equipment and travel." },
+      { "title": "Legal action", "text": "Petitions to court, legal counsel and work with the Knesset." },
+      { "title": "Education", "text": "Talks, workshops and materials for schools and communities." }
+    ],
+    "pigsTitle": "Want to give directly to the pigs?",
+    "pigsText": "The \"Be their angels\" campaign funds field investigators and legal action for pigs in Israel.",
+    "pigsCta": "Give to the campaign"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Talk to us.",
+    "text": "Questions, partnerships, press enquiries or reports of animal abuse: we're here.",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send"
+    },
+    "details": "Contact details",
+    "media": "Press: we're happy to provide footage, investigations and spokespeople."
+  },
+  "accessibility": {
+    "title": "Accessibility statement",
+    "paras": [
+      "Freedom for Animals is committed to equal access for every visitor. This site is built to meet Israeli Standard 5568 and WCAG 2.1 level AA.",
+      "Features include full keyboard navigation, a \"skip to content\" link, high colour contrast, text alternatives for images, screen-reader support, text resizing and respect for your system's reduced-motion setting.",
+      "If you run into an accessibility problem, we want to hear about it and fix it. Email us at the address below."
+    ],
+    "updated": "Last updated: December 2026"
+  },
+  "notFound": {
+    "title": "This page broke free.",
+    "text": "We couldn't find what you were looking for, but there are plenty of other ways to help.",
+    "cta": "Back to home"
+  },
+  "footer": {
+    "about": "A registered nonprofit protecting animals and the environment in Israel.",
+    "explore": "Explore",
+    "rights": "All rights reserved, Freedom for Animals",
+    "a11y": "Accessibility"
+  }
+}
