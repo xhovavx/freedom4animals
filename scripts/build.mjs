@@ -14,6 +14,19 @@ const defaultLocale = cfg.locales[0];
 fs.rmSync(dist, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'public'), dist, { recursive: true });
 
+// Images uploaded straight into public/ (e.g. through GitHub's web upload) are
+// also placed where the pages expect them: logos/emblem in /brand, share images in /og.
+for (const file of fs.readdirSync(path.join(root, 'public'))) {
+  const dir = /^og-.*\.(png|jpe?g)$/.test(file) ? 'og'
+    : /^(logo-.*|emblem|apple-touch-icon)\.(png|webp)$/.test(file) ? 'brand' : null;
+  if (!dir) continue;
+  const target = path.join(dist, dir, file);
+  if (!fs.existsSync(target)) {
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.copyFileSync(path.join(root, 'public', file), target);
+  }
+}
+
 const dicts = Object.fromEntries(
   cfg.locales.map((l) => [l.code, JSON.parse(fs.readFileSync(path.join(root, 'src/locales', `${l.code}.json`), 'utf8'))])
 );
