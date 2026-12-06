@@ -6,10 +6,14 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import cfg from '../site.config.mjs';
 import * as T from '../src/templates.mjs';
+import { resolveSiteUrl, isIndexable, enhancePage, robotsTxt, webManifest, llmsTxt, llmsFullTxt } from './seo.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const defaultLocale = cfg.locales[0];
+cfg.siteUrl = resolveSiteUrl(cfg);
+const indexable = isIndexable(cfg.siteUrl);
+const buildDate = new Date().toISOString().slice(0, 10);
 
 fs.rmSync(dist, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'public'), dist, { recursive: true });
@@ -112,7 +116,7 @@ for (const locale of cfg.locales) {
     const ctx = makeCtx(locale);
     ctx.route = route;
     const out = ctx.href(route).replace(/^\//, '') + 'index.html';
-    write(out, render(ctx));
+    write(out, enhancePage(render(ctx), { ctx, cfg, route, indexable, buildDate }));
     if (locale === defaultLocale) routes.push(route);
   }
 }
@@ -121,7 +125,7 @@ for (const locale of cfg.locales) {
 {
   const ctx = makeCtx(defaultLocale);
   ctx.route = '';
-  write('404.html', T.notFound(ctx));
+  write('404.html', enhancePage(T.notFound(ctx), { ctx, cfg, route: '', indexable, isNotFound: true, buildDate }));
 }
 
 // sitemap.xml with hreflang alternates
@@ -133,6 +137,7 @@ ${cfg.locales
     routes.map(
       (r) => `  <url>
     <loc>${hrefFor(l, r)}</loc>
+    <lastmod>${buildDate}</lastmod>
 ${cfg.locales.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.code}" href="${hrefFor(a, r)}"/>`).join('\n')}
   </url>`
     )
@@ -141,34 +146,23 @@ ${cfg.locales.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.code}" h
 </urlset>
 `;
 write('sitemap.xml', sitemap);
-write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${cfg.siteUrl}/sitemap.xml\n`);
+write('robots.txt', robotsTxt(cfg.siteUrl, indexable));
+write('site.webmanifest', webManifest(cfg, dicts[defaultLocale.code]));
 
-// llms.txt — a plain summary for AI assistants
+// llms.txt (summary) and llms-full.txt (all content, English + Hebrew) for AI assistants
 {
-  const he = makeCtx(defaultLocale);
-  const en = makeCtx(cfg.locales.find((l) => l.code === 'en') || defaultLocale);
-  const lines = [
-    `# ${en.t('meta.siteName')} (${he.t('meta.siteName')})`,
-    '',
-    `> ${en.t('meta.description')}`,
-    '',
-    '## Campaigns',
-    ...T.CAMPAIGNS.map((c) => `- [${en.t(`campaigns.items.${c.slug}.title`)}](${cfg.siteUrl}/en/campaigns/${c.slug}/): ${en.t(`campaigns.items.${c.slug}.short`)}`),
-    '',
-    '## Key pages',
-    `- [About](${cfg.siteUrl}/en/about/)`,
-    `- [Get involved](${cfg.siteUrl}/en/get-involved/)`,
-    `- [Donate](${cfg.siteUrl}/en/donate/)`,
-    `- [Contact](${cfg.siteUrl}/en/contact/): ${cfg.contact.email}`,
-    '',
-    `Languages: ${cfg.locales.map((l) => `${l.name} (${l.code === defaultLocale.code ? '/' : '/' + l.code + '/'})`).join(', ')}`,
-    '',
-  ];
-  write('llms.txt', lines.join('\n'));
+  const ctxFor = (code) => {
+    const l = cfg.locales.find((x) => x.code === code);
+    return l ? makeCtx(l) : null;
+  };
+  const args = { cfg, ctxFor, campaigns: T.CAMPAIGNS, siteUrl: cfg.siteUrl };
+  write('llms.txt', llmsTxt(args));
+  write('llms-full.txt', llmsFullTxt(args));
 }
 
 const pageCount = routes.length * cfg.locales.length + 1;
 console.log(`✓ Built ${pageCount} pages in ${cfg.locales.length} languages → dist/`);
+console.log(`  Site address: ${cfg.siteUrl} (${indexable ? 'indexable' : 'noindex until the real domain is connected'})`);
 for (const [code, keys] of Object.entries(missing)) {
   console.warn(`  ⚠ ${code}: ${keys.size} string(s) fall back to another language, e.g. ${[...keys].slice(0, 3).join(', ')}`);
 }
